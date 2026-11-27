@@ -1,7 +1,5 @@
 A recreation of the classic **Tetris** game developed in **C/C++** using the iGraphics graphics library. The game features smooth gameplay, multiple block types, scoring, levels, music, and persistent high-score tracking.
 
-This was one of my earliest graphics programming projects of Structured Programming Language Sessional course CSE-102.
-
 ---
 
 ## Features
